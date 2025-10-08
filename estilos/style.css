@@ -7,3 +7,12 @@
   --destaque-inverso
   --fundo-card
 */
+
+@charset "UTF-8";
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
