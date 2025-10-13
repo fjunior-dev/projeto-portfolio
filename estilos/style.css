@@ -17,7 +17,7 @@
 }
 
 :root {
-  --fundo-principal: #e2e2e2;
+  --fundo-principal: #f3f3f3;
   --texto: #222222;
   --texto-inverso: #ffffff;
   --destaque: #0077ff;
@@ -282,6 +282,12 @@ footer a:hover {
       aspect-ratio: 1/1;
       max-width: 20%;
       max-height: 200px;
+    }    
+}
+
+@media screen and (max-width: 768px) {
+    section#ficha h1, p {
+      text-align: center;
     }
 }
 
