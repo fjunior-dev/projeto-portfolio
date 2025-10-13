@@ -286,7 +286,8 @@ footer a:hover {
 }
 
 @media screen and (max-width: 768px) {
-    section#ficha h1, p {
+    section#ficha h1,
+    section#ficha h1 p {
       text-align: center;
     }
 }
